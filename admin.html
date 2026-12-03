@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#05030c" />
+  <link rel="manifest" href="/staff.webmanifest" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/staff-apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CF Staff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/admin.css" />
+  <script>
+    (function(){try{var t=localStorage.getItem('campusfix_theme')||'dark';document.documentElement.dataset.theme=t;}catch(e){}})();
+  </script>
+  <title>CampusFix — Staff Portals</title>
+</head>
+<body>
+  <div class="bg-fx"></div>
+  <div class="auth-wrap">
+    <header class="topbar">
+      <a class="brand" href="/admin.html">
+        <span class="brand-mark"><i data-icon="qr" data-size="20"></i></span>
+        <span><span class="brand-name">Campus<b>Fix</b></span><span class="brand-sub">Staff Console</span></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="clock" data-clock><span class="led"></span><span data-clock-text>--:--:--</span></span>
+        <button class="icon-btn" data-theme-toggle></button>
+      </div>
+    </header>
+
+    <main class="auth-main">
+      <div style="width:min(980px,100%);display:grid;justify-items:center">
+        <div class="console-head">
+          <span class="kicker"><i data-icon="lock" data-size="14"></i>Authorized personnel only</span>
+          <h1>Choose your <span>access portal</span></h1>
+          <p>Each department signs in through its own portal and can only open its own dashboard. The Super Admin can open all three.</p>
+        </div>
+
+        <div class="portal-grid">
+          <a class="card portal super" data-dept="super" href="login.html?portal=super">
+            <span class="p-ic"><i data-icon="shield" data-size="26"></i></span>
+            <div><div class="p-code">Full access</div><h3>Super Admin</h3><p>Oversee Technical, Maintenance and Utility, view the all-department overview and register staff.</p></div>
+            <span class="p-go">Sign in <i data-icon="arrowRight" data-size="16"></i></span>
+          </a>
+          <a class="card portal" data-dept="technical" href="login.html?portal=technical">
+            <div class="p-top"><span class="p-ic"><i data-icon="cpu" data-size="22"></i></span><span class="p-code">Portal 01</span></div>
+            <div><h3>Technical</h3><p>Computer hardware, peripherals, AV &amp; network</p></div>
+            <span class="p-go">Sign in <i data-icon="arrowRight" data-size="16"></i></span>
+          </a>
+          <a class="card portal" data-dept="maintenance" href="login.html?portal=maintenance">
+            <div class="p-top"><span class="p-ic"><i data-icon="wrench" data-size="22"></i></span><span class="p-code">Portal 02</span></div>
+            <div><h3>Maintenance</h3><p>Aircon, appliances, electrical &amp; building fixtures</p></div>
+            <span class="p-go">Sign in <i data-icon="arrowRight" data-size="16"></i></span>
+          </a>
+          <a class="card portal" data-dept="utility" href="login.html?portal=utility">
+            <div class="p-top"><span class="p-ic"><i data-icon="droplet" data-size="22"></i></span><span class="p-code">Portal 03</span></div>
+            <div><h3>Utility</h3><p>Furniture, cleaning &amp; general upkeep</p></div>
+            <span class="p-go">Sign in <i data-icon="arrowRight" data-size="16"></i></span>
+          </a>
+        </div>
+
+        <div class="register-strip">
+          <span><i data-icon="users" data-size="16"></i>&nbsp; New department staff? Register and choose your department — the Super Admin approves new accounts.</span>
+          <a class="btn btn-soft btn-sm" href="register.html">Register staff <i data-icon="arrowRight" data-size="14"></i></a>
+        </div>
+      </div>
+    </main>
+    <div class="auth-foot">CampusFix Staff Console · ACLC College of Mandaue · <a href="/product">About CampusFix</a></div>
+  </div>
+  <script type="module">
+    import { initTheme, hydrateIcons, registerSW, startClock } from "/ui.js";
+    initTheme(); hydrateIcons(); registerSW(); startClock();
+  </script>
+</body>
+</html>

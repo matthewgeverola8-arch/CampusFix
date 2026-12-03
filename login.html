@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#05030c" />
+  <link rel="manifest" href="/staff.webmanifest" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/staff-apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CF Staff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/admin.css" />
+  <script>
+    (function(){try{var t=localStorage.getItem('campusfix_theme')||'dark';document.documentElement.dataset.theme=t;}catch(e){}})();
+  </script>
+  <title>CampusFix — Staff Login</title>
+</head>
+<body>
+  <div class="bg-fx"></div>
+  <div id="demoBanner" class="demo-banner hidden"></div>
+  <div class="auth-wrap" id="wrap">
+    <header class="topbar">
+      <a class="brand" href="/admin.html">
+        <span class="brand-mark"><i data-icon="qr" data-size="20"></i></span>
+        <span><span class="brand-name">Campus<b>Fix</b></span><span class="brand-sub">Staff Console</span></span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn btn-ghost btn-sm" href="/admin.html"><i data-icon="grid" data-size="16"></i><span>All portals</span></a>
+        <span class="clock" data-clock><span class="led"></span><span data-clock-text>--:--:--</span></span>
+        <button class="icon-btn" data-theme-toggle></button>
+      </div>
+    </header>
+
+    <main class="auth-main">
+      <div class="card auth-card">
+        <div class="auth-badge" id="badge"></div>
+        <h1 id="title">Sign in</h1>
+        <p class="sub" id="subtitle"></p>
+
+        <form class="auth-form" id="loginForm" novalidate>
+          <div class="auth-error" id="err"></div>
+          <div class="field">
+            <label for="username">Username</label>
+            <div class="input-icon"><i data-icon="user" data-size="18"></i><input class="input" id="username" autocomplete="username" autocapitalize="none" spellcheck="false" required /></div>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="pw-wrap"><input class="input" id="password" type="password" autocomplete="current-password" required /><button type="button" class="pw-toggle" aria-label="Show password"><i data-icon="eye" data-size="18"></i></button></div>
+          </div>
+          <button class="btn btn-accent btn-lg btn-block" id="loginBtn" type="submit">Sign in<i data-icon="arrowRight" data-size="18"></i></button>
+        </form>
+
+        <div class="auth-links">
+          <a href="/admin.html"><i data-icon="arrowLeft" data-size="14"></i> Other portals</a>
+          <a href="register.html" id="regLink">Register an account</a>
+        </div>
+      </div>
+    </main>
+    <div class="auth-foot">CampusFix Staff Console · ACLC College of Mandaue</div>
+  </div>
+  <script type="module" src="/login.js"></script>
+</body>
+</html>

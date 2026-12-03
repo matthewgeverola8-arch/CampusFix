@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>CampusFix — Smart Campus Maintenance for Schools</title>
+  <meta name="description" content="CampusFix is a QR-integrated maintenance, inventory and repair management system for schools. Scan, report, route, fix, and report — in one place." />
+  <meta name="theme-color" content="#05030c" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/product.css" />
+  <script>
+    (function(){try{var t=localStorage.getItem('campusfix_theme')||'dark';document.documentElement.dataset.theme=t;}catch(e){}})();
+  </script>
+</head>
+<body class="product">
+  <div class="bg-fx"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/product">
+      <span class="brand-mark"><i data-icon="qr" data-size="20"></i></span>
+      <span><span class="brand-name">Campus<b>Fix</b></span><span class="brand-sub">Smart campus maintenance</span></span>
+    </a>
+    <nav class="p-nav">
+      <a href="#features">Features</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn btn-ghost btn-sm" href="/admin.html"><i data-icon="shield" data-size="15"></i><span>Staff login</span></a>
+      <button class="icon-btn" data-theme-toggle></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="p-hero">
+      <div class="p-hero-copy">
+        <span class="eyebrow"><span class="led"></span> Built for Philippine schools · Works on any phone</span>
+        <h1>Every broken thing on campus, <span class="grad">reported in 30 seconds</span> and fixed on record.</h1>
+        <p class="lead">CampusFix replaces paper logbooks and chat-group reports with QR codes on every room and asset. Students and teachers scan, describe the problem, and the request goes straight to the right department — Technical, Maintenance or Utility — with a ticket they can track.</p>
+        <div class="p-cta">
+          <a class="btn btn-primary btn-lg" href="/index.html"><i data-icon="qr" data-size="18"></i> Try the live demo</a>
+          <a class="btn btn-ghost btn-lg" href="#contact"><i data-icon="send" data-size="18"></i> Request a school pilot</a>
+        </div>
+        <div class="p-proof">
+          <div><b>3</b><span>departments, auto-routed</span></div>
+          <div><b>0</b><span>apps to install from a store</span></div>
+          <div><b>1-click</b><span>monthly reports &amp; CSV</span></div>
+        </div>
+      </div>
+      <div class="p-hero-visual" aria-hidden="true">
+        <div class="mock-phone">
+          <div class="mp-notch"></div>
+          <div class="mp-screen">
+            <div class="mp-row"><span class="mp-ic tech"><i data-icon="monitor" data-size="16"></i></span><div><b>Projector not turning on</b><small>Room 304 · Technical</small></div></div>
+            <div class="mp-scan"><i data-icon="qr" data-size="64"></i><span class="mp-beam"></span></div>
+            <div class="mp-tl">
+              <div class="on"><span></span>Submitted · 8:02 AM</div>
+              <div class="on"><span></span>In progress · 8:40 AM</div>
+              <div><span></span>Completed</div>
+            </div>
+            <div class="mp-btn">Ticket CF-24117</div>
+          </div>
+        </div>
+        <div class="float-card fc-1"><i data-icon="checkCircle" data-size="16"></i> Routed to Technical</div>
+        <div class="float-card fc-2"><i data-icon="sparkle" data-size="16"></i> Rated 5 / 5</div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="p-sec">
+      <div class="p-head"><span class="kicker">The problem</span><h2>Repairs get lost between the classroom and the office</h2></div>
+      <div class="p-grid g3">
+        <div class="p-card"><span class="p-ic warn"><i data-icon="alert" data-size="20"></i></span><h3>Reports go nowhere</h3><p>Problems are told verbally, written on paper or posted in group chats. Nobody knows who received them or if they were fixed.</p></div>
+        <div class="p-card"><span class="p-ic warn"><i data-icon="box" data-size="20"></i></span><h3>No inventory trail</h3><p>Parts used and replaced are not recorded, so stock runs out without warning and audits take days.</p></div>
+        <div class="p-card"><span class="p-ic warn"><i data-icon="chart" data-size="20"></i></span><h3>No numbers for decisions</h3><p>Administrators cannot see which rooms break most, how long repairs take, or where budget should go.</p></div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="p-sec" id="features">
+      <div class="p-head"><span class="kicker">Features</span><h2>Everything a school maintenance office needs</h2><p>One system for reporters, department staff and administrators.</p></div>
+      <div class="p-grid g3">
+        <div class="p-card"><span class="p-ic"><i data-icon="qr" data-size="20"></i></span><h3>QR code per room &amp; asset</h3><p>Print labels from the dashboard. Scanning fills in the item and room automatically — or upload a photo of the QR.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="send" data-size="20"></i></span><h3>Automatic routing</h3><p>Each problem type goes to the right department instantly. Staff can transfer a request if it was misfiled.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="search" data-size="20"></i></span><h3>Ticket tracking</h3><p>Reporters get a ticket number and a live timeline, then rate the repair when it's done.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="copy" data-size="20"></i></span><h3>Duplicate detection</h3><p>If the same item already has an open request, the reporter is shown it first — fewer repeated tickets.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="clock" data-size="20"></i></span><h3>Oldest-first queue &amp; overdue alerts</h3><p>Pending work is sorted oldest first. Requests past the school's limit are flagged red.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="box" data-size="20"></i></span><h3>Inventory with stock movements</h3><p>Record items added, used and replaced. Low-stock warnings and full asset repair history.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="chart" data-size="20"></i></span><h3>Live analytics dashboard</h3><p>Trends, status mix, top problem categories, waiting time and satisfaction — per department.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="printer" data-size="20"></i></span><h3>Monthly reports</h3><p>Print-ready monthly report and CSV export for Excel, ready for the admin office.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="inbox" data-size="20"></i></span><h3>Real-time notifications</h3><p>New requests appear instantly with a notification bell and optional phone or desktop alerts.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="users" data-size="20"></i></span><h3>Staff approval</h3><p>New staff accounts need Super Admin approval. Disable accounts of staff who leave in one click.</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="settings" data-size="20"></i></span><h3>School settings &amp; announcements</h3><p>Set your school name, overdue limit and post notices like “2F restrooms closed until Friday.”</p></div>
+        <div class="p-card"><span class="p-ic"><i data-icon="upload" data-size="20"></i></span><h3>Installable app</h3><p>Add to Home Screen on iPhone and Android. Works like an app, no store download needed.</p></div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="p-sec" id="how">
+      <div class="p-head"><span class="kicker">How it works</span><h2>From scan to solved in four steps</h2></div>
+      <div class="p-steps">
+        <div class="p-step"><span class="n">1</span><h3>Scan</h3><p>Reporter scans the QR on the room or item with any phone camera.</p></div>
+        <div class="p-step"><span class="n">2</span><h3>Report</h3><p>Name, role, room and a short description, plus an optional photo.</p></div>
+        <div class="p-step"><span class="n">3</span><h3>Route</h3><p>The request lands in the right department's queue in real time.</p></div>
+        <div class="p-step"><span class="n">4</span><h3>Resolve &amp; report</h3><p>Staff update status, log parts used, and the month's report builds itself.</p></div>
+      </div>
+    </section>
+
+    <!-- SECURITY -->
+    <section class="p-sec" id="security">
+      <div class="p-head"><span class="kicker">Security &amp; privacy</span><h2>Designed for the Data Privacy Act</h2></div>
+      <div class="p-grid g2">
+        <div class="p-card row"><span class="p-ic ok"><i data-icon="lock" data-size="20"></i></span><div><h3>Department-level access</h3><p>Database row-level security means Technical staff only see Technical data. Other dashboards show “Not for this department.”</p></div></div>
+        <div class="p-card row"><span class="p-ic ok"><i data-icon="shield" data-size="20"></i></span><div><h3>Approved staff only</h3><p>Accounts must be approved by the Super Admin, and can be disabled anytime.</p></div></div>
+        <div class="p-card row"><span class="p-ic ok"><i data-icon="checkCircle" data-size="20"></i></span><div><h3>Consent before submission</h3><p>Reporters agree to a privacy notice (RA 10173). Minimal data: no ID numbers, phone or e-mail needed.</p></div></div>
+        <div class="p-card row"><span class="p-ic ok"><i data-icon="upload" data-size="20"></i></span><div><h3>Your data, exportable</h3><p>Super Admin can download every request, item and stock movement as CSV for backup or audit.</p></div></div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="p-sec" id="pricing">
+      <div class="p-head"><span class="kicker">Pricing</span><h2>Simple plans for every school size</h2><p>Proposed launch pricing in Philippine pesos. Final pricing depends on hosting costs and school requirements.</p></div>
+      <div class="p-price">
+        <div class="price-card">
+          <h3>Starter</h3><p class="muted">Small schools &amp; pilot run</p>
+          <div class="amt"><b>₱0</b><span>/ first semester</span></div>
+          <ul><li>All core features</li><li>Up to 300 QR-tagged assets</li><li>3 department accounts + Super Admin</li><li>Email support</li></ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Start a pilot</a>
+        </div>
+        <div class="price-card hot">
+          <span class="tag">Most popular</span>
+          <h3>Campus</h3><p class="muted">One campus, full features</p>
+          <div class="amt"><b>₱2,500</b><span>/ month</span></div>
+          <ul><li>Unlimited assets &amp; requests</li><li>Unlimited staff accounts</li><li>Setup, QR printing guide &amp; staff training</li><li>Monthly data backup</li><li>Priority support</li></ul>
+          <a class="btn btn-primary btn-block" href="#contact">Get Campus</a>
+        </div>
+        <div class="price-card">
+          <h3>Multi-campus</h3><p class="muted">School systems &amp; branches</p>
+          <div class="amt"><b>Custom</b><span>quote</span></div>
+          <ul><li>Several campuses in one console</li><li>Custom departments &amp; categories</li><li>Own domain &amp; branding</li><li>On-site training</li></ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Contact us</a>
+        </div>
+      </div>
+      <p class="fine">Proposed prices for planning purposes only. One-time setup fee may apply for QR label printing and on-site installation.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="p-sec" id="faq">
+      <div class="p-head"><span class="kicker">FAQ</span><h2>Questions schools ask</h2></div>
+      <div class="p-faq">
+        <details><summary>Do students need to download an app or create an account?</summary><p>No. They scan the QR with their phone camera and fill in a short form. Staff can also install CampusFix to their home screen like an app.</p></details>
+        <details><summary>What if a phone camera can't scan?</summary><p>Reporters can take a photo of the QR, upload an image, or choose the room and problem type manually.</p></details>
+        <details><summary>Can we change the departments or problem categories?</summary><p>The standard setup has Technical, Maintenance and Utility. Custom departments and categories are part of the Multi-campus plan.</p></details>
+        <details><summary>Does it need internet?</summary><p>Yes, an internet connection is needed to send and receive requests. The app loads quickly and keeps its screens cached on the device.</p></details>
+        <details><summary>Where is our data stored?</summary><p>In a managed PostgreSQL database (Supabase) with row-level security, encrypted connections and daily provider backups. The Super Admin can export everything at any time.</p></details>
+        <details><summary>How long does setup take?</summary><p>A typical campus can be set up in a day: create staff accounts, add rooms and assets, then print and post the QR labels.</p></details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="p-sec" id="contact">
+      <div class="p-contact">
+        <div>
+          <h2>Bring CampusFix to your school</h2>
+          <p class="lead">Start with a free one-semester pilot. We'll help set up your departments, tag your first rooms, and train your staff.</p>
+          <ul class="checks"><li><i data-icon="check" data-size="16"></i> Free pilot for one semester</li><li><i data-icon="check" data-size="16"></i> Staff training included</li><li><i data-icon="check" data-size="16"></i> Your data stays yours — export anytime</li></ul>
+        </div>
+        <form class="p-form card" id="leadForm">
+          <div class="field"><label for="lName">Your name</label><input class="input" id="lName" required maxlength="80" /></div>
+          <div class="field"><label for="lSchool">School</label><input class="input" id="lSchool" required maxlength="120" /></div>
+          <div class="field"><label for="lRole">Your role</label><select class="select" id="lRole"><option>School administrator</option><option>Facilities / maintenance head</option><option>IT head</option><option>Teacher</option><option>Other</option></select></div>
+          <div class="field"><label for="lMsg">Message (optional)</label><textarea class="textarea" id="lMsg" rows="3" maxlength="500" placeholder="Number of buildings, rooms, departments…"></textarea></div>
+          <button class="btn btn-primary btn-block" type="submit"><i data-icon="send" data-size="16"></i> Prepare my inquiry e-mail</button>
+          <small class="hint">Opens your e-mail app with the details filled in. Nothing is sent until you press Send.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="p-foot">
+    <div><span class="brand-name">Campus<b>Fix</b></span><p class="muted">QR-Integrated Campus Maintenance, Inventory &amp; Repair Management System · Capstone project, ACLC College of Mandaue</p></div>
+    <div class="p-foot-links"><a href="/index.html">Report a repair</a><a href="/admin.html">Staff console</a><a href="#security">Privacy</a></div>
+  </footer>
+
+  <script type="module" src="/product.js"></script>
+</body>
+</html>
